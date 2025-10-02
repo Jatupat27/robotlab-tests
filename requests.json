@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user1@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user2@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user3@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user4@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user5@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user6@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user7@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user8@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user9@test.com", "password": "pass1234" }
+  },
+  {
+    "url": "https://robot-lab-five.vercel.app/api/register",
+    "method": "POST",
+    "body": { "email": "user10@test.com", "password": "pass1234" }
+  }
+]
